@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="stylesheet" href="currency_converter.css">
+</head>
+
+<body>
+    <div class="container ">
+        <h2>Currency Converter</h2>
+        <form id="convert-form">
+            <label>Amount</label>
+            <input class="ask" type="number" id="Amount" placeholder="Amount" />
+            
+   
+                    
+                    <label>From</label>
+                    <select id="currencies">
+                <option>Usd</option>
+                <option>Euro</option>
+                <option>Pound</option>
+                <option>Inr</option>
+                <option>Aed</option>
+            </select>
+            <br>
+              <button  id = "button-swap"type="button" ><img src="images/Screenshot 2026-02-01 160941.png" width="20px"></button>
+            <label>to</label>
+           
+            <select id="currencies2">
+                <option>Usd</option>
+                <option>Euro</option>
+                <option>Pound</option>
+                <option>Inr</option>
+                <option>Aed</option>
+               </select>
+               <button id = "convert">Convert</button>
+               <br>
+               <p id = "price"></p>
+
+        </form>
+
+    </div>
+    <script src="currency_converter.js"></script>
+</body>
+
+</html>
